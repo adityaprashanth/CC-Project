@@ -1,0 +1,15 @@
+# Ignore large data files and folders
+/patent_data/
+/data/
+*.csv
+*.db
+
+# Ignore frontend dependencies
+/frontend/node_modules/
+
+# Ignore backend build output (assuming Maven)
+/backend/target/
+
+# Ignore other common files
+.env
+*.log
